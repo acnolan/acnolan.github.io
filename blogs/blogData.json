@@ -294,6 +294,13 @@
                 "Tags": ["Urbanism"],
                 "Description": "October's prompt - Ghost story, happy Halloween! (I did this late so it also is for November! Happy Thanksgiving!)",
                 "Key": "Flaneur10"
+            },
+            {
+                "Title": "Flâneur Club - December - Civic Holiday Celebration",
+                "Date": "2026-12-05",
+                "Tags": ["Urbanism"],
+                "Description": "December's prompt - Share the history of a local civic holiday celebration.",
+                "Key": "Flaneur11"
             }
         ]
 }
